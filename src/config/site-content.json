@@ -1,8 +1,8 @@
 {
 	"meta": {
-		"title": "YYsuni",
-		"description": "YYsuni 的个人博客，记录前端开发、探索、笔记。前端 UI 更新代码仓库。",
-		"username": "Suni"
+		"title": "Alchemy",
+		"description": "AlchemyLin's Blog.",
+		"username": "AlchemyLin"
 	},
 	"theme": {
 		"colorBrand": "#2fcbe7",
@@ -45,21 +45,21 @@
 		{
 			"id": "github",
 			"type": "github",
-			"value": "https://github.com/yysuni",
+			"value": "https://github.com/lx0564",
 			"label": "Github",
 			"order": 3
 		},
 		{
-			"id": "juejin",
-			"type": "juejin",
-			"value": "https://juejin.cn/user/2427311675422382",
-			"label": "稀土掘金",
+			"id": "instagram",
+			"type": "instagram",
+			"value": "https://www.instagram.com/junmoxin/",
+			"label": "Instagram",
 			"order": 2
 		},
 		{
 			"id": "email",
 			"type": "email",
-			"value": "yysuni1001@gmail.com",
+			"value": "linxin0564@gmail.com",
 			"label": "",
 			"order": 1
 		}
